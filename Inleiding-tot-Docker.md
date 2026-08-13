@@ -52,5 +52,33 @@ Start Docker Desktop en accepteer de overeenkomst.
 
 - docker run: maakt en start een container
 - -d: wordt toegevoegd aan het run commando om het in detached mode te starten zodat je de container niet gelinkt is aan je cmd
-- -p 80:80: connecteerd een port in je computer aan een port in de container, in dit geval localhost 80 van jouw computer aan port 80 van de container
+- -p 80:80: connecteert een port in je computer aan een port in de container, in dit geval localhost 80 van jouw computer aan port 80 van de container
 - docker/getting-started: dit is een voorbeeld van een image dat je zou kunnen opstarten
+
+<img width="792" height="122" alt="image" src="https://github.com/user-attachments/assets/55e0dce4-56cf-43dc-be17-f4827c17f32e" />
+
+dit zou moeten verschijnen op je Docker Desktop, de naam zal wel anders zijn:
+<img width="987" height="47" alt="image" src="https://github.com/user-attachments/assets/f22e1748-6094-4b38-a212-ae5755d18a18" />
+
+´docker stop CONTAINER´ stopt de container met de gegeven ID
+<img width="890" height="127" alt="image" src="https://github.com/user-attachments/assets/27ad5c77-0434-41fe-85c8-7ebfcf0c1d47" />
+Een gestopte container:
+<img width="1005" height="51" alt="image" src="https://github.com/user-attachments/assets/f9fdc8f1-1d84-4f40-be31-da254c72d0cb" />
+
+`docker start CONTAINER` start de container met gegeven ID
+<img width="846" height="137" alt="image" src="https://github.com/user-attachments/assets/0df3597e-4407-4845-b8cb-3b11d6bdb054" />
+gestarte container:
+<img width="996" height="50" alt="image" src="https://github.com/user-attachments/assets/c3b01c5a-9fe5-4b05-98d2-29258c71a791" />
+
+`docker restart CONTAINER` herstart de container met de gegeven ID
+<img width="840" height="142" alt="image" src="https://github.com/user-attachments/assets/7d69522e-8e65-47db-b09e-85f55a187c64" />
+
+`docker rm CONTAINER` verwijdert de container met de gegeven ID
+<img width="1047" height="155" alt="image" src="https://github.com/user-attachments/assets/f4b1aa1e-977b-4ce5-9920-d696f39930e9" />
+
+`docker ps` toont alle actieve containers
+<img width="1047" height="191" alt="image" src="https://github.com/user-attachments/assets/75c19c19-6531-4f93-bd41-470f4f322057" />
+
+`docker ps -a` toont alle containers
+<img width="1047" height="577" alt="image" src="https://github.com/user-attachments/assets/cc7d7a68-17bf-48f4-a2af-c5d7b0a2753c" />
+
