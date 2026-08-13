@@ -103,3 +103,45 @@ Dit is een voorbeeld van een dockerfile voor de installatie van een Node.js. Hie
 - `RUN yarn install --production`: RUN voert een commando uit terwijl docker de image aan het maken is. In dit geval zal het de dependencies installeren die in package.json staan. de `--production` betekent dat het de productie dependencies zal installeren, maar niet de development dependencies.
 
 - `CMD ["node", "src/index.js"]`: CMD maakt een commando dat wordt uitgevoerd wanneer een container gestart wordt van deze image. Wanneer je dus de container opstart voer docker `node src/index.js` uit binnen in de container.
+
+# Docker Compose
+## wat is Docker Compose
+ Docker compose wordt gebruikt om multi-container applicaties te maken. Dit is nodig bij applicaties met een database bijvoobeeld, waarbij de database op een apparte container zou staan dan de applicatie zelf. Docker Compose maakt een YAML file die alle services bepaalt.
+
+## Voorbeeld YAML bestand
+`services:
+  app:
+    image: node:18-alpine
+    command: sh -c "yarn install && yarn run dev"
+    ports:
+      - 3000:3000
+    working_dir: /app
+    volumes:
+      - ./:/app
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_USER: root
+      MYSQL_PASSWORD: secret
+      MYSQL_DB: todos
+
+  mysql:
+    image: mysql:8.0
+    volumes:
+      - todo-mysql-data:/var/lib/mysql
+    environment: 
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: todos
+
+volumes:
+  todo-mysql-data:`
+
+Dit is een voorbeeld van een YAML bestand met een node.js applicatie en een mysql database.
+
+De verschillende containers staan onder services. Er is 1 app, dit is de node.js applicatie, en 1 mysql, dit is de database.
+
+In app wordt de image gespecifieerd (node.js 18 met alpine linux), dan word het commando uitgevoerd, de ports worden gedefinieerd en de working directory en de volume wordt bepaald.
+
+in mysql wordt ook de image gespecifieerd en de volume bepaald.
+
+op het einde worden ook de volumes in de top level declareren
+
