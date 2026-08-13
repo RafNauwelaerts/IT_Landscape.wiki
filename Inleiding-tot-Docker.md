@@ -10,5 +10,5 @@ Nog een voordeel aan containers is dat er makkelijker backups kunnen gemaakt wor
 - **Stap 1: Controleer hardwareVirtualisatie**
 
 Open taakbeheer. Kies Prestaties, processor en controleer of virtualisatie ingeschakelt is
-<img width="1177" height="691" alt="virtualisatieAan" src="https://github.com/user-attachments/assets/318a96b5-06fa-47d1-965a-8a2717e9fee2" />
+<img width="600" height="340" alt="virtualisatieAan" src="https://github.com/user-attachments/assets/318a96b5-06fa-47d1-965a-8a2717e9fee2" />
 -
