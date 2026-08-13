@@ -7,13 +7,13 @@ Nog een voordeel aan containers is dat er makkelijker backups kunnen gemaakt wor
 
 
 # Installatie Docker
-- **Stap 1: Controleer hardwareVirtualisatie**
+## - **Stap 1: Controleer hardwareVirtualisatie**
 
 Open taakbeheer. Kies Prestaties, processor en controleer of virtualisatie ingeschakeld is.
 
 <img width="600" height="340" alt="virtualisatieAan" src="https://github.com/user-attachments/assets/318a96b5-06fa-47d1-965a-8a2717e9fee2" />
 
-- **Stap 2: intalleer, controleer, en update wsl**
+## - **Stap 2: intalleer, controleer, en update wsl**
 
 Open windows terminal of PowerShell. Om wsl te installeren doe: 
 `wsl --install`
@@ -30,19 +30,19 @@ update wsl met:
 
 <img width="719" height="104" alt="0de1732b-c069-4869-a599-fc22e693b67e" src="https://github.com/user-attachments/assets/5c569fb2-eb6e-496f-84d3-6466625afe22" />
 
-- **stap 3: download docker desktop**
+## - **stap 3: download docker desktop**
 
 Ga naar [de docker website](https://www.docker.com/products/docker-desktop/) en download de juiste versie van docker desktop afhankelijk van je OS en processor (voor de meeste windows pc's zal dit de AMD 64 versie zijn)
 
 <img width="1146" height="695" alt="4655cd56-8935-46c1-bd65-cbf8b2a12e96" src="https://github.com/user-attachments/assets/ab00aad7-ea7b-40ce-9150-b54a4de08503" />
 
-- **stap 4: start de installatie**
+## - **stap 4: start de installatie**
 
 Start de net gedownloade Docker Desktop Installer.exe. Kies de aanbevolen instalatiesettings.
 
 <img width="526" height="409" alt="f0011c9a-2211-4859-9a8c-e003a6681ba2" src="https://github.com/user-attachments/assets/66822c7b-e829-46de-82ae-f21aec07da78" />
 
--**Stap 5: Start Docker Desktop**
+## -**Stap 5: Start Docker Desktop**
 
 Start Docker Desktop en accepteer de overeenkomst.
 
