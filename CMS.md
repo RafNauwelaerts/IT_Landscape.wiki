@@ -67,13 +67,22 @@ De volumes db_data en wordpress_data zorgen ervoor dat de gegevens bewaard blijv
 Controleer voordat je de containers start of Docker Compose de configuratie correct kan lezen:
 `docker compse config`
 
+<img width="527" height="837" alt="image" src="https://github.com/user-attachments/assets/ac466a17-5a93-42f7-a50e-35a1dec04045" />
+
+
 5. Start de dockerfile en controleer of hij draait
 start beide containers op in de achtergrond 
 `docker compose up -d`
+
+<img width="525" height="201" alt="image" src="https://github.com/user-attachments/assets/393b417d-ba0f-4667-9c74-eea3d86627cf" />
+
 
 controleer dan of hij opgestart is
 ` docker compose ps`
 `docker ps`
 
+<img width="886" height="320" alt="image" src="https://github.com/user-attachments/assets/3a7c3438-9f6e-465e-91b3-02b795a4958e" />
+
+
 6. Open Wordpress
-Open een browser en ga naar http://localhost:8080. Je krijgt de WordPress-installatiewizard. Kies Nederlands, vul een sitetitel, gebruikersnaam, sterk wachtwoord en e-mailadres in en klik op WordPress installeren.
+Open een browser en ga naar [http://localhost:8080](http://localhost:8080). Je krijgt de WordPress-installatiewizard. Kies Nederlands, vul een sitetitel, gebruikersnaam, sterk wachtwoord en e-mailadres in en klik op WordPress installeren.
