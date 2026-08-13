@@ -65,4 +65,15 @@ De volumes db_data en wordpress_data zorgen ervoor dat de gegevens bewaard blijv
 
 4. Controleer het YAML-bestand
 Controleer voordat je de containers start of Docker Compose de configuratie correct kan lezen:
-´docker compse config´
+`docker compse config`
+
+5. Start de dockerfile en controleer of hij draait
+start beide containers op in de achtergrond 
+`docker compose up -d`
+
+controleer dan of hij opgestart is
+` docker compose ps`
+`docker ps`
+
+6. Open Wordpress
+Open een browser en ga naar http://localhost:8080. Je krijgt de WordPress-installatiewizard. Kies Nederlands, vul een sitetitel, gebruikersnaam, sterk wachtwoord en e-mailadres in en klik op WordPress installeren.
