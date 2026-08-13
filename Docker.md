@@ -133,7 +133,8 @@ Dit is een voorbeeld van een dockerfile voor de installatie van een Node.js. Hie
       MYSQL_DATABASE: todos
 
 volumes:
-  todo-mysql-data:```
+  todo-mysql-data:
+```
 
 Dit is een voorbeeld van een YAML bestand met een node.js applicatie en een mysql database.
 
