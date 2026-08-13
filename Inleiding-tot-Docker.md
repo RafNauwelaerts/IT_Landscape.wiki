@@ -15,4 +15,19 @@ Open taakbeheer. Kies Prestaties, processor en controleer of virtualisatie inges
 
 - **Stap 2: intalleer, controleer, en update wsl**
 
-Open windows terminal of PowerShell. Om wsl te installeren doe: `wsl --install`
+Open windows terminal of PowerShell. Om wsl te installeren doe: 
+`wsl --install`
+
+<img width="1066" height="337" alt="bee02d10-5954-4b1f-8d9b-0dfed3d918cd" src="https://github.com/user-attachments/assets/9965930d-b310-43ef-a9be-223d91496d17" />
+
+controleer de install met:
+`wsl --version`
+
+<img width="687" height="230" alt="c76db7d4-b9a3-4e56-940f-bc605ff5edc8" src="https://github.com/user-attachments/assets/6ea18986-934a-4671-b1f7-635925c11655" />
+
+update wsl met:
+`wsl --update`
+
+
+
+
