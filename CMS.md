@@ -86,3 +86,16 @@ controleer dan of hij opgestart is
 
 6. Open Wordpress
 Open een browser en ga naar [http://localhost:8080](http://localhost:8080). Je krijgt de WordPress-installatiewizard. Kies Nederlands, vul een sitetitel, gebruikersnaam, sterk wachtwoord en e-mailadres in en klik op WordPress installeren.
+
+<img width="457" height="877" alt="image" src="https://github.com/user-attachments/assets/6172e3a6-28c6-4e3f-836b-464c841285cf" />
+
+<img width="902" height="882" alt="image" src="https://github.com/user-attachments/assets/bdd8d39a-3339-44d3-a1c3-be1cdb58021a" />
+
+nadat je de deze gegevens ingevuld hebt kan je je inloggen en dan kom je uit op het dashboard
+
+# de CV pagina
+
+Na het inloggen op de wordpress maakte ik een nieuwe pagina aan om mijn cv op te zetten. dit stond onder het pagina tablad.
+
+<img width="897" height="682" alt="pagina_toevoegen" src="https://github.com/user-attachments/assets/9c14c77f-59dd-48a6-865f-f0ba467d010f" /> 
+
