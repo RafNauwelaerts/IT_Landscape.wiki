@@ -116,6 +116,7 @@ dan voegde ik mijn werkervaring toe met een h2 als werkervaring en een h3 voor d
 <img width="932" height="685" alt="werkervaring" src="https://github.com/user-attachments/assets/5d376657-d677-4eaa-b8b5-51952766d8e9" />
 
 dan deed ik hetzelfde voor mijn opleiding, maar hier maakte ik de marge van de gewone tekst kleiner zodat deze dichtbij de titels zat
+
 <img width="327" height="522" alt="marge" src="https://github.com/user-attachments/assets/925fc72e-d9ee-4bc5-8d67-a03d283efcf0" />
 <img width="601" height="401" alt="opleiding" src="https://github.com/user-attachments/assets/776024b9-89f4-47c9-9e9c-51e54c3d7c30" />
 
