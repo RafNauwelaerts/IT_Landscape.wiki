@@ -103,6 +103,40 @@ dan voegde ik een blok toe met mijn foto door eerst op deze plus te duwen en dan
 <img width="810" height="71" alt="blok toevoegen" src="https://github.com/user-attachments/assets/fbb0f86d-d314-4017-9c23-c39e173e86c6" />
 <img width="432" height="367" alt="image" src="https://github.com/user-attachments/assets/114d810f-ea52-4918-9b05-d17a75426868" />
 
+dan lijnde ik de foto links uit met deze knop links vanboven:
+
+<img width="342" height="437" alt="rechts uitlijnen" src="https://github.com/user-attachments/assets/9a8f3114-0738-4b56-9b42-b4db944db6cc" />
+
+om dan tekst links te kunnen zetten: 
+
+<img width="1182" height="511" alt="introtekst" src="https://github.com/user-attachments/assets/ee3d94e4-d6c1-4ec4-9cf4-1d2a47cf0acf" />
+
+dan voegde ik mijn werkervaring toe met een h2 als werkervaring en een h3 voor de funties die ik heb gehad met tekst onder. Ik lijnde ook de tekst met de tijdperiode rechts uit en maakte deze kleiner.
+
+<img width="932" height="685" alt="werkervaring" src="https://github.com/user-attachments/assets/5d376657-d677-4eaa-b8b5-51952766d8e9" />
+
+dan deed ik hetzelfde voor mijn opleiding, maar hier maakte ik de marge van de gewone tekst kleiner zodat deze dichtbij de titels zat
+<img width="327" height="522" alt="marge" src="https://github.com/user-attachments/assets/925fc72e-d9ee-4bc5-8d67-a03d283efcf0" />
+<img width="601" height="401" alt="opleiding" src="https://github.com/user-attachments/assets/776024b9-89f4-47c9-9e9c-51e54c3d7c30" />
+
+dan maakte ik een tabel aan voor mijn vaardigheden in te zetten:
+
+<img width="1421" height="655" alt="tabelaanmaken" src="https://github.com/user-attachments/assets/b87ef2ce-cb30-418d-b103-edaa079bca4c" />
+<img width="860" height="472" alt="vaardigheden" src="https://github.com/user-attachments/assets/88ae9b26-d38f-4f87-9025-9572d1503bd3" />
+
+ik deed hetzelfde voor mijn taalvaardigheden:
+<img width="852" height="357" alt="talen" src="https://github.com/user-attachments/assets/8d06c35d-fb9a-4a4a-8456-7a1301b6c5ff" />
+
+dan voegde ik een titel en een unorderd list toe om mijn hobby's op te lijsten:
+<img width="437" height="327" alt="hobbys" src="https://github.com/user-attachments/assets/0f2cb8a8-12d1-4fa2-b308-8ecd1d895743" />
+
+ten slotte zette ik een paar van mijn gegevens van onder:
+
+<img width="551" height="386" alt="personalia" src="https://github.com/user-attachments/assets/bd319c9e-f583-4747-b983-258df932b51c" />
+
+
+
+
 
 
 
