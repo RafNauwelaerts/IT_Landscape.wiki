@@ -82,3 +82,20 @@ gestarte container:
 `docker ps -a` toont alle containers
 <img width="1047" height="577" alt="image" src="https://github.com/user-attachments/assets/cc7d7a68-17bf-48f4-a2af-c5d7b0a2753c" />
 
+# Dockerfile
+## wat is Dockerfile
+Een dockerfile is een document met text in die de instructies heeft om een container image te maken
+## Dockerfile voorbeeld
+`FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]`
+
+Dit is een voorbeeld van een dockerfile voor de installatie van een Node.js. Hier is een uitleg voor wat elke lijn betekend.
+
+-`FROM node:18-alpine`: FROM kiest het startpunt of de basis operating system en software voor de image. In dit geval containt dite Node.js 18, npm en alpine linux OS.
+-`WORKDIR /app`: dit zet `/app` als de working directory binnen in de container
+-`COPY . .`: Dit kopieert files van de computer naar de docker image. De eerste ´.´ betekend de huidige directory op mij computer. De tweede ´.´ betekend de huidige directory binnen in de image. Dit is dus ´/app´ zoals we in de vorige lijn gespecifieerd hebben
+-`RUN yarn install --production`: RUN voert een commando uit terwijl docker de image aan het maken is. In dit geval zal het de dependencies installeren die in package.json staan. de `--production` betekend dat het de productie dependencies zal installeren, maar niet de development dependencies.
+-`CMD ["node", "src/index.js"]`: CMD maakt een commando dat wordt uitgevoerd wanneer een container gestart wordt van deze image. Wanneer je dus de container opstart voer docker `node src/index.js` uit binnen in de container.
