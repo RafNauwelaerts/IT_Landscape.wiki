@@ -28,6 +28,9 @@ controleer de install met:
 update wsl met:
 `wsl --update`
 
+<img width="719" height="104" alt="0de1732b-c069-4869-a599-fc22e693b67e" src="https://github.com/user-attachments/assets/5c569fb2-eb6e-496f-84d3-6466625afe22" />
 
+- **stap 3: download docker desktop**
 
+Ga naar [de docker website](https://www.docker.com/products/docker-desktop/)
 
