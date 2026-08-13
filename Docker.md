@@ -109,7 +109,8 @@ Dit is een voorbeeld van een dockerfile voor de installatie van een Node.js. Hie
  Docker compose wordt gebruikt om multi-container applicaties te maken. Dit is nodig bij applicaties met een database bijvoobeeld, waarbij de database op een apparte container zou staan dan de applicatie zelf. Docker Compose maakt een YAML file die alle services bepaalt.
 
 ## Voorbeeld YAML bestand
-```services:
+```
+services:
   app:
     image: node:18-alpine
     command: sh -c "yarn install && yarn run dev"
