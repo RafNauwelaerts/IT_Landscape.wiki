@@ -2,7 +2,7 @@
 Voor de CMS heb ik Wordpress gekozen. Ik koos dit omdat het de populairste CMS is van de drie en dus het meeste gebruikt wordt. Blijkbaar zijn meer dan 40% van alle websites met Wordpress gemaakt, het heeft dus een heel grote community. Het ik ook een van de simpelere en meer intuïtieve CMS systemen dus ik vond het een goede om mee te beginnen.
 
 De editor van Wordpress is de Gutenberg Block Editor. Hiermee is elke foto, titel of textvak zijn eigen blok die je kan verplaatsen op je scherm zonder code te gebruiken.
-De achterliggende programmeertaal is PHP en wat bekende websites die Wordpress gebruiken zijn
+De achterliggende programmeertaal is PHP en wat bekende websites die Wordpress gebruiken zijn:
 
 - the onion
 - the white house
@@ -17,3 +17,52 @@ Open je commandprompt, maak een aparte map aan voor de WordPress-installatie en 
 mkdir C:\docker\wordpress
 cd C:\docker\wordpress
 ```
+
+2. Maak een compose.yaml
+Maak in `C:\docker\wordpress` een text bestand aan met de naam compose.yaml. Dit kan met Notepad:
+```
+notepad compose.yaml
+```
+
+3. voeg de Docker Compose-configuratie toe
+Aangezien we zowel een wordpress image als een database image gaan nodig hebben gebruiken we een docker compose file. We gaan dus deze code toevoegen aan de compose.yaml en het bestand opslagen:
+```
+services:
+  db:
+    image: mariadb:latest
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: wordpress123
+      MARIADB_ROOT_PASSWORD: root123
+    volumes:
+      - db_data:/var/lib/mysql
+
+  wordpress:
+    image: wordpress:latest
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress123
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - wordpress_data:/var/www/html
+
+volumes:
+  db_data:
+  wordpress_data:
+
+```
+De service db gebruikt de MariaDB-image. De service wordpress gebruikt de WordPress-image. Docker Compose maakt automatisch een netwerk zodat WordPress de database kan bereiken via de servicenaam db.
+De poortmapping 8080:80 betekent dat poort 8080 van Windows wordt gekoppeld aan poort 80 van de WordPress-container.
+De volumes db_data en wordpress_data zorgen ervoor dat de gegevens bewaard blijven wanneer een container opnieuw wordt aangemaakt.
+
+4. Controleer het YAML-bestand
+Controleer voordat je de containers start of Docker Compose de configuratie correct kan lezen:
+´docker compse config´
