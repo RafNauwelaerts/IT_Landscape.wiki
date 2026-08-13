@@ -46,4 +46,11 @@ Start de net gedownloade Docker Desktop Installer.exe. Kies de aanbevolen instal
 
 Start Docker Desktop en accepteer de overeenkomst.
 
+# Docker basis commando's
 
+`docker run -dp 80:80 docker/getting-started`
+
+- docker run: maakt en start een container
+- -d: wordt toegevoegd aan het run commando om het in detached mode te starten zodat je de container niet gelinkt is aan je cmd
+- -p 80:80: connecteerd een port in je computer aan een port in de container, in dit geval localhost 80 van jouw computer aan port 80 van de container
+- docker/getting-started: dit is een voorbeeld van een image dat je zou kunnen opstarten
