@@ -9,3 +9,10 @@ De achterliggende programmeertaal is PHP en wat bekende websites die Wordpress g
 - NASA
 - TechCrunch
 
+# Opstart instructies
+1. Maak een projectmap
+Open je commandprompt, maak een aparte map aan voor de WordPress-installatie en ga naar die map.
+
+```mkdir C:\docker\wordpress
+cd C:\docker\wordpress
+```
