@@ -95,7 +95,14 @@ nadat je de deze gegevens ingevuld hebt kan je je inloggen en dan kom je uit op 
 
 # de CV pagina
 
-Na het inloggen op de wordpress maakte ik een nieuwe pagina aan om mijn cv op te zetten. dit stond onder het pagina tablad.
+Na het inloggen op de wordpress maakte ik een nieuwe pagina aan om mijn cv op te zetten. dit stond onder het pagina's tabblad bij maak nieuwe pagina aan.
 
 <img width="897" height="682" alt="pagina_toevoegen" src="https://github.com/user-attachments/assets/9c14c77f-59dd-48a6-865f-f0ba467d010f" /> 
+
+dan voegde ik een blok toe met mijn foto door eerst op deze plus te duwen en dan foto selecteren:
+<img width="810" height="71" alt="blok toevoegen" src="https://github.com/user-attachments/assets/fbb0f86d-d314-4017-9c23-c39e173e86c6" />
+<img width="432" height="367" alt="image" src="https://github.com/user-attachments/assets/114d810f-ea52-4918-9b05-d17a75426868" />
+
+
+
 
