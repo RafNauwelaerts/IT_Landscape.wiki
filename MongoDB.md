@@ -109,7 +109,25 @@ Met deze database, die heel makkelijk was om op te zetten, kunnen we dus eigenli
 
 ## beheerssoftware
 
-Het is mogelijk om veel te doen in de commandprompt, maar het gaat veel sneller gaan en duidelijker zijn met een beheerssoftware. In dit geval gaan we gebruik maken van Mongo Express voor onze beheerssoftware. Het is mogelijk om deze met commando's te verbinden met onze container, maar het gaat veel vlotter gaan met een docker compose file. H
+Het is mogelijk om veel te doen in de commandprompt, maar het gaat veel sneller gaan en duidelijker zijn met een beheerssoftware. In dit geval gaan we gebruik maken van Mongo Express voor onze beheerssoftware. Het is mogelijk om deze met commando's te verbinden met onze container, maar het gaat veel vlotter gaan met een docker compose file. Hier is een stap voor stap uitleg:
+
+1. Maak een nieuwe map
+Maak een nieuwe map voor onze compose file in te houden. We kunnen dit doen met de commandprompt:
+```
+mkdir C:\docker\mongodb
+```
+```
+cd C:\docker\mongodb
+```
+
+2. Maak de compose.yaml
+maak een text document om het docker compose document van te maken, dit gaat met een cmd command:
+```
+notepade compose.yaml
+```
+In dit document gaan we onze docker compose file invullen. Deze gaat er zo uitzien:
+
+
 ```
 services:
     mongo:
@@ -125,7 +143,7 @@ services:
         environment:
             - ME_CONFIG_MONGODB_SERVER=mongo
             - ME_CONFIG_MONGODB_PORT=27017
-            - ME_CONFIG_MONGODB_ENABLE_ADMIN=false
+            - ME_CONFIG_MONGODB_ENABLE_ADMIN=true
             - ME_CONFIG_MONGODB_AUTH_DATABASE=admin
             - ME_CONFIG_MONGODB_AUTH_USERNAME=${MONGO_ROOT_USER}
             - ME_CONFIG_MONGODB_AUTH_PASSWORD=${MONGO_ROOT_PASSWORD}
@@ -138,3 +156,34 @@ services:
 volumes:
     mongo-data:
 ```
+Slaag de compose.yaml dan op.
+
+3. Voer het docker commando uit
+We gaan nu MongoDB en MongoDB Express containers uivoeren via de yaml met dit commando:
+```
+docker compose up -d
+```
+
+<img width="982" height="577" alt="started using server" src="https://github.com/user-attachments/assets/ed94d20a-453c-433f-b0e2-41f28dd5ee41" />
+
+
+5. Open de beheerssoftware
+ga nu naar [http://localhost:8081/](http://localhost:8081/) daar kom je uit op de beheerssoftware waar we data gaan kunnen bekijken en manipuleren in onze database.
+
+<img width="1317" height="572" alt="image" src="https://github.com/user-attachments/assets/91de715e-fba1-4235-b1cd-9c5bb8d8dcc9" />
+
+
+6. Database aanmaken
+Voor een database aan te maken vullen we de naam van onze nieuwe database in en klikken we op maak database. Daarna klikken we op view. Ik noemde mijn database shop.
+
+7. Collection aanmaken
+In de database doen we hetzelfde om een collection aan te maken. Deze noemde ik products.
+
+<img width="1296" height="452" alt="image" src="https://github.com/user-attachments/assets/5b9be060-1d41-42b9-9a56-5068a3cdcf54" />
+
+8. Database managen
+
+Op deze pagina is het heel makkelijk om nieuwe documenten toe te voegen, op te zoeken, te editen en te verwijderen.
+Om nieuwe documenten toe te voegen druk je op new document en vul je de json in. Om producten te verwijderen druk je op de vuilbak naast het product. Om producten te editen druk je op de blauwe knop met een kettinkje op. Ten slotte om producten op te zoeken is er een search engine.
+
+<img width="1301" height="642" alt="image" src="https://github.com/user-attachments/assets/03bbfe6a-5221-46d1-b57b-3c0dbfdf9135" />
