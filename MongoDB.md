@@ -107,23 +107,34 @@ db.products.find()
 
 Met deze database, die heel makkelijk was om op te zetten, kunnen we dus eigenlijk al alles doen dat we willen.
 
-## Managements software
+## beheerssoftware
 
-Heel veel is mogelijk in de commandprompt, maar het is veel gebruiksvriendelijker om een managementsoftware te gebruiken. We gaan dus MangoDB Compass gebruiken om veel sneller zicht op onze database te hebben en vlotter veranderingen kunnen maken. Hier is hoe we dit installeren:
-
-1. MongoDB Compass downloaden
-ga naar [https://www.mongodb.com/try/download/compass](https://www.mongodb.com/try/download/compass), kies de recentste stable version voor het juiste platform en klik op download.
-
-<img width="900" height="497" alt="image" src="https://github.com/user-attachments/assets/8b00251c-1be4-4dba-82e3-11de7f1fcf50" />
-
-2. Open MongoDB Compass
-Open de file die je net hebt gedownload. Het zal even laden en dan op dit scherm uitkomen:
-
-<img width="1242" height="827" alt="image" src="https://github.com/user-attachments/assets/05caddff-e030-4b63-875c-c56c6ae81ed6" />
-
-3. Verbind MongoDB Compass met je databas
-Om zicht te krijgen op jouw database druk je op "Add new connection"
-en vul je in de url de connectie met de juiste port. In ons geval zal dit al juist zijn omdat wij de standaard port voor mongoDB hebben gekozen. Druk dan op "save & connect".
-
-<img width="1181" height="616" alt="image" src="https://github.com/user-attachments/assets/39618b05-6b94-4fb8-bdfe-abe606368779" />
-
+Het is mogelijk om veel te doen in de commandprompt, maar het gaat veel sneller gaan en duidelijker zijn met een beheerssoftware. In dit geval gaan we gebruik maken van Mongo Express voor onze beheerssoftware. Het is mogelijk om deze met commando's te verbinden met onze container, maar het gaat veel vlotter gaan met een docker compose file. H
+```
+services:
+    mongo:
+        image: mongo:latest
+        environment:
+            - MONGO_INITDB_ROOT_USERNAME=${MONGO_ROOT_USER}
+            - MONGO_INITDB_ROOT_PASSWORD=${MONGO_ROOT_PASSWORD}
+            - MONGO_INITDB_DATABASE=project
+        volumes:
+            - mongo-data:/data/db
+    mongo-express:
+        image: mongo-express:latest
+        environment:
+            - ME_CONFIG_MONGODB_SERVER=mongo
+            - ME_CONFIG_MONGODB_PORT=27017
+            - ME_CONFIG_MONGODB_ENABLE_ADMIN=false
+            - ME_CONFIG_MONGODB_AUTH_DATABASE=admin
+            - ME_CONFIG_MONGODB_AUTH_USERNAME=${MONGO_ROOT_USER}
+            - ME_CONFIG_MONGODB_AUTH_PASSWORD=${MONGO_ROOT_PASSWORD}
+            - ME_CONFIG_BASICAUTH_USERNAME=${MONGOEXPRESS_LOGIN}
+            - ME_CONFIG_BASICAUTH_PASSWORD=${MONGOEXPRESS_PASSWORD}
+        depends_on:
+            - mongo
+        ports:
+          - "8081:8081"
+volumes:
+    mongo-data:
+```
