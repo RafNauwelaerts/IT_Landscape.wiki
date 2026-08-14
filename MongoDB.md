@@ -40,3 +40,70 @@ docker run -dp 27017:27017 -v mongodb_data:/data/db mongo:latest
 met dit commando wordt een container met de recentste versie van mongoDB aangemaakt. De container word op port 27017 gemapped (de standaard port van mongoDB) en er wordt een volume aangemaakt om de data op te slagen.
 
 
+## docker commando's
+
+Op dit moment kunnen we al heel veel gaan doen met de database. Hier zijn wat commando's dat we kunnen gebruiken op de database. We gaan beginnen met in onze container de MongoDB-shell te openen:
+```
+docker exec -it CONTAINER mongosh
+```
+<img width="982" height="577" alt="started using server" src="https://github.com/user-attachments/assets/63722d06-159f-4fd1-b06e-0a0df67f5601" />
+
+Vanaf deze shell kunnen we rechtstreeks de database managen. Eerst maken we een database aan. In dit geval ga ik data invullen voor een winkel:
+```
+use winkel
+```
+<img width="270" height="42" alt="image" src="https://github.com/user-attachments/assets/1ed275d5-59f1-40de-956c-194d75c7a071" />
+
+nu zitten we in een database genaamd winkel. We kunnen collecties toevoegen en bekijken
+```
+db.createCollection("products")
+show collections
+```
+
+<img width="497" height="97" alt="image" src="https://github.com/user-attachments/assets/4b407426-24ef-4035-b032-96004dbc521f" />
+
+en we kunnen één of meerdere producten toevoegen
+```
+db.products.insertOne({
+    naam: "Laptop",
+    merk: "Lenovo",
+    prijs: 899,
+    voorraad: 5
+})
+```
+
+<img width="631" height="232" alt="image" src="https://github.com/user-attachments/assets/8cfcd44e-3e2b-49eb-b138-30ca28624069" />
+
+```
+db.products.insertMany([
+    { naam: "Muis", merk: "Logitech", prijs: 29.99, voorraad: 20 },
+    { naam: "Monitor", merk: "Samsung", prijs: 249, voorraad: 8 },
+    { naam: "Toetsenbord", merk: "Logitech", prijs: 59.99, voorraad: 15 }
+])
+
+```
+<img width="906" height="322" alt="image" src="https://github.com/user-attachments/assets/b331e805-a9a4-4732-95d3-e434259cf97b" />
+
+We kunnen deze producten ook opzoeken, hier zoeken we naar alle producten van lenovo:
+```
+db.products.find({ merk: "Lenovo"})
+```
+
+<img width="562" height="227" alt="image" src="https://github.com/user-attachments/assets/007db3c2-55bf-4ccf-b8db-dec9ee5755b9" />
+
+We kunnen ook producten verwijderen:
+```
+db.products.deleteOne({ naam: "Laptop"})
+```
+<img width="592" height="42" alt="image" src="https://github.com/user-attachments/assets/4a44c989-858b-4846-933f-50d6ae519f83" />
+
+
+Dan checken we of het product effectief verwijderd is 
+```
+db.products.find()
+```
+<img width="657" height="552" alt="image" src="https://github.com/user-attachments/assets/d1cdfe23-5c4a-4ab3-9fba-ccc739ce24df" />
+
+Met deze database, die heel makkelijk was om op te zetten, kunnen we dus eigenlijk al alles doen dat we willen.
+
+
