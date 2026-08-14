@@ -65,7 +65,7 @@ De volumes db_data en wordpress_data zorgen ervoor dat de gegevens bewaard blijv
 
 4. Controleer het YAML-bestand
 Controleer voordat je de containers start of Docker Compose de configuratie correct kan lezen:
-`docker compse config`
+`docker compose config`
 
 <img width="527" height="837" alt="image" src="https://github.com/user-attachments/assets/ac466a17-5a93-42f7-a50e-35a1dec04045" />
 
