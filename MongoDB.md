@@ -7,6 +7,7 @@ Bijvoorbeeld:
     "leeftijd": 20,
     "adres": "voorbeeldstraat 27"
     "hobby's": ["tennis","gamen"]
+}
 
 ```
 ## Wat zijn de voordelen
@@ -106,4 +107,9 @@ db.products.find()
 
 Met deze database, die heel makkelijk was om op te zetten, kunnen we dus eigenlijk al alles doen dat we willen.
 
+## Managements software
 
+Heel veel is mogelijk in de commandprompt, maar het is veel gebruiksvriendelijker om een managementsoftware te gebruiken. We gaan dus MangoDB Compass gebruiken om veel sneller zicht op onze database te hebben en vlotter veranderingen kunnen maken. Hier is hoe we dit installeren:
+
+1. MongoDB Compass downloaden
+ga naar [https://www.mongodb.com/try/download/compass](https://www.mongodb.com/try/download/compass) 
