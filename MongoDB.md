@@ -112,4 +112,18 @@ Met deze database, die heel makkelijk was om op te zetten, kunnen we dus eigenli
 Heel veel is mogelijk in de commandprompt, maar het is veel gebruiksvriendelijker om een managementsoftware te gebruiken. We gaan dus MangoDB Compass gebruiken om veel sneller zicht op onze database te hebben en vlotter veranderingen kunnen maken. Hier is hoe we dit installeren:
 
 1. MongoDB Compass downloaden
-ga naar [https://www.mongodb.com/try/download/compass](https://www.mongodb.com/try/download/compass) 
+ga naar [https://www.mongodb.com/try/download/compass](https://www.mongodb.com/try/download/compass), kies de recentste stable version voor het juiste platform en klik op download.
+
+<img width="900" height="497" alt="image" src="https://github.com/user-attachments/assets/8b00251c-1be4-4dba-82e3-11de7f1fcf50" />
+
+2. Open MongoDB Compass
+Open de file die je net hebt gedownload. Het zal even laden en dan op dit scherm uitkomen:
+
+<img width="1242" height="827" alt="image" src="https://github.com/user-attachments/assets/05caddff-e030-4b63-875c-c56c6ae81ed6" />
+
+3. Verbind MongoDB Compass met je databas
+Om zicht te krijgen op jouw database druk je op "Add new connection"
+en vul je in de url de connectie met de juiste port. In ons geval zal dit al juist zijn omdat wij de standaard port voor mongoDB hebben gekozen. Druk dan op "save & connect".
+
+<img width="1181" height="616" alt="image" src="https://github.com/user-attachments/assets/39618b05-6b94-4fb8-bdfe-abe606368779" />
+
