@@ -16,4 +16,27 @@ Ook als je een snel veranderende database hebt kan mongoDB of een andere noSQL e
 
 Dit wilt niet zeggen dat mongoDB strict beter is dan een standaard SQL database. SQL is veel beter voor databases met veel relaties tussen gegevens en als een een rigide en voorspelbare database wilt.
 
+## praktische toepassingen
+MongoDB wordt gebruikt bij veel verschillende soorten applicaties. Hier zijn wat voorbeelden van veel gebruikte use-cases:
+
+- **content managment systems**
+Voor CMSen is mongoDB een goede keuze om de data van een pagina op te slagen. Elke gebruiker zal een andere pagina maken met andere data en dan is de flexibiliteit van mongoDB heel voordelig.
+
+- **logging**
+Ook voor logging is mongoDB een goede keuze. Logs kunnen meerdere sub-logs hebben en dus zijn niet altijd dezelfde vorm.
+
+- webshops
+Voor webshops kan mongoDB ook een goede keuze zijn. Zeker als je verschillende soorten producten hebt die niet altijd dezelfde variables hebben, bijvoorbeeld moet je voor sommige producten een kleur bijhouden en andere niet.
+
+# Opstarten mongoDB
+
+Een mongoDB container opstarten met docker is eigenlijk heel erg simpel. Aangezien we maar een container nodig hebben kunnen we dit met één commando in het commandprompt opstarten:
+```
+docker run -dp 27017:27017 -v mongodb_data:/data/db mongo:latest
+
+```
+<img width="1020" height="426" alt="download mongo" src="https://github.com/user-attachments/assets/e80abb8f-0478-4649-8136-15a0bf2d5aa4" />
+
+met dit commando wordt een container met de recentste versie van mongoDB aangemaakt. De container word op port 27017 gemapped (de standaard port van mongoDB) en er wordt een volume aangemaakt om de data op te slagen.
+
 
