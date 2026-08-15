@@ -187,3 +187,58 @@ Op deze pagina is het heel makkelijk om nieuwe documenten toe te voegen, op te z
 Om nieuwe documenten toe te voegen druk je op new document en vul je de json in. Om producten te verwijderen druk je op de vuilbak naast het product. Om producten te editen druk je op de blauwe knop met een kettinkje op. Ten slotte om producten op te zoeken is er een search engine.
 
 <img width="1301" height="642" alt="image" src="https://github.com/user-attachments/assets/03bbfe6a-5221-46d1-b57b-3c0dbfdf9135" />
+
+# beheer
+
+## beheersacties
+
+Wanneer je een echte database hebt is beheer en behoud van de database heel belangrijk. Zo moet je bijvoorbeerld regelmatig back-ups maken van de database. Dit kan je doen met mongodump.
+
+```
+mongodump --uri="mongodb://localhost:27017" --out=/backup
+```
+
+Ook schaalbaarheid is heel belangrijk voor een database. Een database kan op verschillende manieren schaalbaarheid hebben:
+
+ - verticale schaalbaarheid
+
+bij verticale schaalbaarheid geef je een server meer cpu power of ram. 
+
+- horizontale schaalbaarheid
+
+Bij horizontale schaalbaarheid verdeel je je server over meerder servers. Je hebt bijvoorbeeld replica sets waarbij je de data in meerdere servers opslaagt zodat als één server crasht je nog steeds toegang hebt op de tweede server. Sharding kan gebruikt worden bij zeer grote databases, hierbij verdeelt de database de data op verschillende servers. Er kunnen dan meerdere servers zijn met elk een deel van de data.
+
+## docker volumes
+
+Docker volumes zijn een goede manier om je hele container op te slagen. hier is een yaml file waarin een volume wordt gespecifieerd.
+services:
+    mongo:
+        image: mongo:latest
+        environment:
+            - MONGO_INITDB_ROOT_USERNAME=${MONGO_ROOT_USER}
+            - MONGO_INITDB_ROOT_PASSWORD=${MONGO_ROOT_PASSWORD}
+            - MONGO_INITDB_DATABASE=project
+        volumes:
+            - mongo-data:/data/db
+    mongo-express:
+        image: mongo-express:latest
+        environment:
+            - ME_CONFIG_MONGODB_SERVER=mongo
+            - ME_CONFIG_MONGODB_PORT=27017
+            - ME_CONFIG_MONGODB_ENABLE_ADMIN=true
+            - ME_CONFIG_MONGODB_AUTH_DATABASE=admin
+            - ME_CONFIG_MONGODB_AUTH_USERNAME=${MONGO_ROOT_USER}
+            - ME_CONFIG_MONGODB_AUTH_PASSWORD=${MONGO_ROOT_PASSWORD}
+            - ME_CONFIG_BASICAUTH_USERNAME=${MONGOEXPRESS_LOGIN}
+            - ME_CONFIG_BASICAUTH_PASSWORD=${MONGOEXPRESS_PASSWORD}
+        depends_on:
+            - mongo
+        ports:
+          - "8081:8081"
+volumes:
+    mongo-data:
+```
+
+Hierbij wordt eerst een volume met de naam mongo-data gemaakt die de data van mongodb uit /data/db opslaagt. Op het einde van een yaml file moet je duidelijk maken welke volumes je allemaall hebt aangemaakt of gebruikt.
+ Een volume is belangrijk om data persistent te maken. Zo blijft de data nadat je container wordt afgesloten nog in het volume opgeslagen. Volumes kunnen ook gebruikt worden om nieuwe containers op te starten met dezelfde data.
+
