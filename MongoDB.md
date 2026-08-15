@@ -211,6 +211,8 @@ Bij horizontale schaalbaarheid verdeel je je server over meerder servers. Je heb
 ## docker volumes
 
 Docker volumes zijn een goede manier om je hele container op te slagen. hier is een yaml file waarin een volume wordt gespecifieerd.
+
+```
 services:
     mongo:
         image: mongo:latest
